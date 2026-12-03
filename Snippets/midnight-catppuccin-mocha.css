@@ -492,9 +492,6 @@ body {
   background-position: center calc(-1 * var(--border-thickness));
   background-size: 100% calc(100% + 2 * var(--border-thickness));
 }
-.root_NxZlvf {
-  background: none;
-}
 
 #user-profile-editing-panel.isExpanded_s3DB6Y + .outer_P1YEjQ {
   border-radius: 0 var(--radius-lg) var(--radius-lg) 0 !important;
