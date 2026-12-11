@@ -2427,3 +2427,9 @@ body,
 .newBadgeWrapper_SOY5H6 .newBadge_SOY5H6 {
   background-color: transparent !important;
 }
+
+.refresh-title-bar-large,
+.refresh-title-bar-large body {
+  --top-bar-height: 40px;
+  --custom-app-top-bar-height: var(--top-bar-height);
+}
