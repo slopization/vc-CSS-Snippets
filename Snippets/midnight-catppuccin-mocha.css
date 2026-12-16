@@ -31,6 +31,8 @@ body {
   --elevation-high: none;
 }
 
+.container_rhYbEd > .toolbar_rhYbEd,
+.container_rhYbEd > .contentContainer_rhYbEd,
 .guilds_pog62O,
 .sidebarList_pog62O,
 .panels_pog62O,
@@ -49,7 +51,11 @@ body {
 .headerBar_tSk_LE,
 .scroller_jkJlMe,
 .container_nMe-a6 > .content_z_gUBg,
-.shop_Mqg79R,
+.shop_Mqg79R > div > .container_ybUK7Z,
+.shopViewWrapper_Mqg79R,
+.container_Og3lGk > .container_ybUK7Z,
+.container_Og3lGk .scrollbarGutterStable_tqapBM,
+.applicationStore_6U3jXZ,
 .content_z_gUBg > aside > .outer_P1YEjQ,
 .searchResultsWrap_QHVbp3,
 .container_BkGrJJ,
@@ -172,9 +178,13 @@ body {
   margin-bottom: var(--gap);
 }
 .title_z_gUBg {
-  border: none;
+  border: none !important;
   background: none !important;
   margin-bottom: 0;
+}
+
+.headerBar_tSk_LE {
+  border: var(--border-thickness) solid var(--border-subtle) !important;
 }
 
 .page_pog62O > div > .chat_z_gUBg > .content_z_gUBg {
@@ -235,32 +245,67 @@ body {
   border: none;
   background: none;
 }
-.applicationStore_6U3jXZ {
-  background: none;
-}
 
 .shop_Mqg79R {
   overflow: hidden;
   height: auto;
+  background: none !important;
+  border: 0;
+
+  .shopViewWrapper_Mqg79R {
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+  }
 }
+
 .shop_XBXDcd {
   margin-top: calc(var(--custom-channel-header-height) * -1 - 16px);
+}
+
+.container_Og3lGk {
+  background: none;
+  border: 0;
+}
+
+.applicationStore_6U3jXZ {
+  background: none;
+
+  .navBar_jHfUxk {
+    background-color: var(--bg-4);
+    border-color: var(--border-subtle);
+  }
 }
 
 .container_ZTJWQo {
   border: none;
 }
 
+.outer_P1YEjQ {
+  border: var(--border-thickness) solid var(--border-subtle);
+  background-position: center calc(-1 * var(--border-thickness));
+  background-size: 100% calc(100% + 2 * var(--border-thickness));
+
+  &.user-profile-popout {
+    --border-thickness: 1px;
+    box-shadow: none;
+  }
+}
+.outer_P1YEjQ,
+.inner_P1YEjQ {
+  border-radius: var(--radius-lg) !important;
+}
 .aside_HbUF2J {
   padding: 0;
   background: none;
 
   .user-profile-sidebar {
     margin-left: var(--gap);
-    background-position: center calc(-1 * var(--border-thickness));
-    background-size: 100% calc(100% + 2 * var(--border-thickness));
     box-shadow: none;
   }
+}
+
+#user-profile-editing-panel.isExpanded_s3DB6Y + .outer_P1YEjQ {
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0 !important;
 }
 
 .searchResultsWrap_QHVbp3 {
@@ -362,6 +407,7 @@ body {
 .wrapper_oQjLgZ > .wrapper_oITdBA {
   background: none;
 }
+.page_pog62O > .container_rhYbEd,
 .page_pog62O > .chat_z_gUBg {
   background: none !important;
 }
@@ -481,20 +527,8 @@ body {
   border-radius: var(--radius-md);
 }
 
-.contentWrapper_58b0l2,
-.outer_P1YEjQ,
-.inner_P1YEjQ {
+.contentWrapper_58b0l2 {
   border-radius: var(--radius-lg) !important;
-}
-
-.outer_P1YEjQ {
-  border: 1px solid var(--border-subtle);
-  background-position: center calc(-1 * var(--border-thickness));
-  background-size: 100% calc(100% + 2 * var(--border-thickness));
-}
-
-#user-profile-editing-panel.isExpanded_s3DB6Y + .outer_P1YEjQ {
-  border-radius: 0 var(--radius-lg) var(--radius-lg) 0 !important;
 }
 
 .container_g6VwXp {
@@ -944,7 +978,7 @@ body {
     --content-inventory-overlay-text-secondary: var(--text-3);
     --context-menu-backdrop-background: red;
     --control-brand-foreground: var(--accent-2);
-    --control-brand-foreground-new: lime;
+    --control-brand-foreground-new: var(--accent-2);
     --control-connect-background-active: var(--accent-5);
     --control-connect-background-default: var(--accent-4);
     --control-connect-background-hover: var(--accent-3);
@@ -1209,6 +1243,7 @@ body {
     --scrollbar-auto-track: transparent;
     --scrollbar-thin-thumb: var(--bg-1);
     --scrollbar-thin-track: transparent;
+    --slider-indicator-background: var(--accent-2);
     --slider-track-background: var(--bg-2);
     --spine-default: var(--text-5);
     --spoiler-hidden-background: yellow;
@@ -1751,6 +1786,11 @@ body {
   .colorable_K9Xq13.primaryDark_K9Xq13.active_K9Xq13:not(.disabled_K9Xq13),
   .colorable_K9Xq13.primaryDark_K9Xq13:hover:not(.disabled_K9Xq13) {
     background-color: var(--bg-1);
+  }
+
+  .container_Og3lGk .scrollbarGutterStable_tqapBM .details_RGwqSL,
+  .container_ZTJWQo .scrollbarGutterStable_tqapBM .container_bvFqCe {
+    --text-overlay-light: var(--text-1) !important;
   }
 }
 
